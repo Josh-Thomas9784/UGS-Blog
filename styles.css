@@ -1,0 +1,141 @@
+:root {
+    color-scheme: light;
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+    color: #242a27;
+    background: #f7f8f6;
+    font-synthesis: none;
+    text-rendering: optimizeLegibility;
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+    line-height: 1.5;
+}
+
+* {
+    box-sizing: border-box;
+}
+
+body {
+    min-width: 320px;
+    min-height: 100vh;
+    margin: 0;
+}
+
+.site-header {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    min-height: 76px;
+    padding: 0 7.5%;
+    border-bottom: 1px solid #e8ebe7;
+}
+
+.wordmark {
+    color: inherit;
+    font-size: 1.2rem;
+    font-weight: 700;
+    letter-spacing: -0.06em;
+    text-decoration: none;
+}
+
+.wordmark span {
+    color: #78927d;
+}
+
+.header-note {
+    color: #7d8580;
+    font-size: 0.875rem;
+}
+
+.page {
+    width: min(100% - 40px, 720px);
+    margin: 76px auto 64px;
+}
+
+.eyebrow {
+    margin: 0 0 12px;
+    color: #78927d;
+    font-size: 0.75rem;
+    font-weight: 700;
+    letter-spacing: 0.14em;
+}
+
+h1 {
+    margin: 0;
+    font-size: clamp(2.2rem, 5vw, 3.2rem);
+    font-weight: 600;
+    letter-spacing: -0.055em;
+}
+
+.post-meta {
+    margin: 14px 0 0;
+    color: #727a75;
+}
+
+.post-header {
+    padding-bottom: 30px;
+    border-bottom: 1px solid #e6e9e5;
+}
+
+.section-label {
+    margin: 0;
+    color: #4e5e52;
+    font-size: 0.8rem;
+    font-weight: 700;
+    letter-spacing: 0.08em;
+    text-transform: uppercase;
+}
+
+.post-content {
+    padding: 22px 0 8px;
+    font-size: 1.0625rem;
+}
+
+.post-content p {
+    margin: 0 0 22px;
+}
+
+.sources-section {
+    margin-top: 12px;
+    padding-top: 22px;
+    border-top: 1px solid #edf0ec;
+}
+
+.references-list {
+    margin: 12px 0 0;
+    padding: 0;
+    list-style: none;
+}
+
+.references-list li {
+    margin: 0 0 10px;
+    padding-left: 1.5rem;
+    color: #7d8580;
+    text-indent: -1.5rem;
+    overflow-wrap: anywhere;
+}
+
+.references-list cite {
+    font-style: italic;
+}
+
+.references-list a {
+    color: inherit;
+    text-decoration-color: #b7c0b9;
+    text-underline-offset: 2px;
+}
+
+@media (max-width: 560px) {
+    .site-header {
+        min-height: 64px;
+        padding: 0 20px;
+    }
+
+    .header-note {
+        font-size: 0.75rem;
+    }
+
+    .page {
+        margin-top: 48px;
+    }
+
+}
