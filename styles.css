@@ -100,6 +100,18 @@ h1 {
     border-top: 1px solid #edf0ec;
 }
 
+.dissemination-section {
+    margin-top: 12px;
+    padding-top: 22px;
+    border-top: 1px solid #edf0ec;
+}
+
+.dissemination-section p {
+    margin: 12px 0 0;
+    color: #727a75;
+    font-size: 1rem;
+}
+
 .references-list {
     margin: 12px 0 0;
     padding: 0;
